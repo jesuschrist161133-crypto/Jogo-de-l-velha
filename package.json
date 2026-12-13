@@ -1,0 +1,14 @@
+{
+  "name": "jogo-da-velha-neon",
+  "version": "1.0.0",
+  "description": "Jogo da Velha Edição Neon pronto para Web, PWA, Android e iOS.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "cap:init": "npx cap init \"Jogo da Velha Neon\" com.jogodavelha.neon --web-dir=.",
+    "cap:android": "npx cap add android && npx cap sync",
+    "cap:ios": "npx cap add ios && npx cap sync"
+  },
+  "keywords": ["jogo-da-velha", "tic-tac-toe", "pwa", "capacitor"],
+  "license": "MIT"
+}

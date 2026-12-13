@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0b0f19"/>
+  <rect x="24" y="24" width="464" height="464" rx="96" fill="none" stroke="#24304d" stroke-width="10"/>
+  <line x1="184" y1="76" x2="184" y2="436" stroke="#24304d" stroke-width="12" stroke-linecap="round"/>
+  <line x1="328" y1="76" x2="328" y2="436" stroke="#24304d" stroke-width="12" stroke-linecap="round"/>
+  <line x1="76" y1="184" x2="436" y2="184" stroke="#24304d" stroke-width="12" stroke-linecap="round"/>
+  <line x1="76" y1="328" x2="436" y2="328" stroke="#24304d" stroke-width="12" stroke-linecap="round"/>
+  <!-- X Neon -->
+  <line x1="95" y1="95" x2="155" y2="155" stroke="#00f0ff" stroke-width="16" stroke-linecap="round"/>
+  <line x1="155" y1="95" x2="95" y2="155" stroke="#00f0ff" stroke-width="16" stroke-linecap="round"/>
+  <line x1="226" y1="226" x2="286" y2="286" stroke="#00f0ff" stroke-width="16" stroke-linecap="round"/>
+  <line x1="286" y1="226" x2="226" y2="286" stroke="#00f0ff" stroke-width="16" stroke-linecap="round"/>
+  <!-- O Neon -->
+  <circle cx="392" cy="125" r="32" fill="none" stroke="#ff2a85" stroke-width="16"/>
+  <circle cx="125" cy="392" r="32" fill="none" stroke="#ff2a85" stroke-width="16"/>
+</svg>

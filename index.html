@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0b0f19" />
+  <meta name="description" content="Jogo da Velha - Edição Neon. Jogue contra a IA Impossível ou com amigos offline." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Jogo da Velha" />
+
+  <title>Jogo da Velha — Edição Neon</title>
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app-container">
+    <header class="header">
+      <h1>JOGO DA VELHA</h1>
+      <span class="subtitle">EDIÇÃO NEON</span>
+    </header>
+
+    <section class="controls" aria-label="Configurações de partida">
+      <div class="mode-selector" role="group" aria-label="Modo de jogo">
+        <button id="btn-pvp" class="mode-btn" data-mode="pvp">2 Jogadores</button>
+        <button id="btn-ai-easy" class="mode-btn" data-mode="easy">IA Fácil</button>
+        <button id="btn-ai-hard" class="mode-btn active" data-mode="hard">IA Impossível</button>
+      </div>
+    </section>
+
+    <section class="scoreboard" aria-label="Placar">
+      <div class="score-card x-card">
+        <span class="score-label">JOGADOR X</span>
+        <span id="score-x" class="score-value">0</span>
+      </div>
+      <div class="score-card draw-card">
+        <span class="score-label">EMPATES</span>
+        <span id="score-draw" class="score-value">0</span>
+      </div>
+      <div class="score-card o-card">
+        <span class="score-label" id="label-o">IA (O)</span>
+        <span id="score-o" class="score-value">0</span>
+      </div>
+    </section>
+
+    <div id="status-banner" class="status-banner" role="status" aria-live="polite">
+      Sua vez (<span class="neon-x">X</span>)
+    </div>
+
+    <section class="board" id="board" role="grid" aria-label="Tabuleiro do Jogo da Velha">
+      <button class="cell" data-index="0" aria-label="Casa 1"></button>
+      <button class="cell" data-index="1" aria-label="Casa 2"></button>
+      <button class="cell" data-index="2" aria-label="Casa 3"></button>
+      <button class="cell" data-index="3" aria-label="Casa 4"></button>
+      <button class="cell" data-index="4" aria-label="Casa 5"></button>
+      <button class="cell" data-index="5" aria-label="Casa 6"></button>
+      <button class="cell" data-index="6" aria-label="Casa 7"></button>
+      <button class="cell" data-index="7" aria-label="Casa 8"></button>
+      <button class="cell" data-index="8" aria-label="Casa 9"></button>
+    </section>
+
+    <footer class="actions">
+      <button id="btn-restart" class="action-btn primary">Nova Rodada</button>
+      <button id="btn-reset-score" class="action-btn secondary">Zerar Placar</button>
+      <button id="btn-install" class="action-btn install hidden">Instalar App</button>
+    </footer>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

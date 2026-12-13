@@ -1,0 +1,9 @@
+{
+  "appId": "com.jogodavelha.neon",
+  "appName": "Jogo da Velha Neon",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
